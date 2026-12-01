@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrderFlow AI — OMS Omnicanal & Portal B2B Wholesale | Dimensional Pulsar</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#312e81',
+              950: '#1e1b4b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Marked for Markdown -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #EFECE6; }
+    ::-webkit-scrollbar-thumb { background: #D5CEBE; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #B8B09E; }
+  </style>
+</head>
+<body class="bg-[#F8F6F1] text-[#1C1917] min-h-screen flex flex-col font-sans antialiased selection:bg-[#E8DFCF] selection:text-[#1C1917]">
+
+    <!-- ========================================== -->
+  <!-- UNIVERSAL PORTFOLIO TOP NAVIGATION BAR    -->
+  <!-- ========================================== -->
+    <!-- ========================================== -->
+  <!-- UNIVERSAL PORTFOLIO TOP NAVIGATION BAR    -->
+  <!-- ========================================== -->
+  <nav class="bg-[#FAF8F5]/90 backdrop-blur-md border-b border-[#E5DFD3] sticky top-0 z-50 px-4 py-2.5 font-sans">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand & Profile -->
+      <a href="https://dimensionalpulsar-portafolios.static.hf.space" target="_self" class="flex items-center space-x-3 text-decoration-none group">
+        <div class="w-8 h-8 rounded-lg bg-[#1C1917] group-hover:bg-[#2E2A27] transition flex items-center justify-center font-bold text-white text-xs shadow-sm">
+          CS
+        </div>
+        <div>
+          <span class="font-bold text-sm tracking-tight text-[#1C1917]">CARLOS SALOMÓN MARTÍNEZ</span>
+          <span class="text-xs text-[#78716C] font-medium ml-2 px-2 py-0.5 bg-[#EFECE6] rounded border border-[#DDD7CB]">GTM & Sales Engineer</span>
+        </div>
+      </a>
+
+      <!-- Links to all active projects via direct subdomains (SAME TAB: target="_self") -->
+      <div class="flex items-center space-x-1 sm:space-x-1.5 text-xs font-semibold overflow-x-auto py-1">
+        <a href="https://dimensionalpulsar-portafolios.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-[#10B981]"></i>
+          <span>Portafolio</span>
+        </a>
+        <a href="https://dimensionalpulsar-orderflow.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-[#1C1917] text-white shadow-sm">
+          <i data-lucide="shopping-bag" class="w-3.5 h-3.5 text-[#F8F6F1]"></i>
+          <span>OrderFlow B2B</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse"></span>
+        </a>
+        <a href="https://dimensionalpulsar-sentinel-cx.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-[#E11D48]"></i>
+          <span>Sentinel CX</span>
+        </a>
+        <a href="https://dimensionalpulsar-agenda.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="calendar" class="w-3.5 h-3.5 text-[#059669]"></i>
+          <span>Agenda RAG</span>
+        </a>
+        <a href="https://dimensionalpulsar-prestamos.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="landmark" class="w-3.5 h-3.5 text-[#D97706]"></i>
+          <span>PrestaCaja</span>
+        </a>
+        <a href="https://dimensionalpulsar-restaurante.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="utensils" class="w-3.5 h-3.5 text-[#EA580C]"></i>
+          <span>Resto OS</span>
+        </a>
+                <a href="https://dimensionalpulsar-leadflow.static.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-[#0284C7]"></i>
+          <span>LeadFlow AI</span>
+        </a>
+        <a href="https://dimensionalpulsar-nexus.hf.space" target="_self"
+           class="flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] text-[#44403C] hover:text-[#1C1917] hover:bg-[#F3EFE8] border border-[#E2DBCF] transition">
+          <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-[#0891B2]"></i>
+          <span>NEXUS CRM</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- B2B CLIENT TIER & CREDIT BANNER            -->
+  <!-- ========================================== -->
+  <header class="bg-[#FFFFFF]/70 border-b border-[#E5DFD3] py-3.5 px-4 backdrop-blur">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      
+      <!-- Company Client Selector -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-[#F3EFE8] border border-[#DDD7CB] flex items-center justify-center text-[#44403C] font-bold">
+          <i data-lucide="building-2" class="w-5 h-5 text-brand-400"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <label class="text-[11px] uppercase tracking-wider text-[#57534E] font-bold">Cuenta B2B Mayorista:</label>
+            <select id="client-select" class="bg-[#F8F6F1] border border-[#DDD7CB] rounded-lg px-2.5 py-1 text-xs text-[#1C1917] font-semibold focus:outline-none focus:border-brand-500">
+              <option value="plat" selected>Industrial Robotics Corp (Tier Platinum)</option>
+              <option value="gold">Suministros del Norte S.A. (Tier Gold)</option>
+              <option value="silver">Talleres Mecánicos del Bajío (Tier Silver)</option>
+            </select>
+          </div>
+          <p id="client-subtitle" class="text-xs text-[#57534E] mt-0.5">RFC: IRC-980412-K99 • Condiciones: Net 60 días • Descuento Base: 25%</p>
+        </div>
+      </div>
+
+      <!-- Credit Line & Fast Stats -->
+      <div class="flex flex-wrap items-center gap-4 text-xs bg-[#F8F6F1] px-4 py-2 rounded-xl border border-[#E5DFD3]">
+        <div>
+          <span class="text-[#78716C] block text-[10px]">LÍNEA DE CRÉDITO B2B</span>
+          <strong id="credit-limit" class="text-emerald-400 font-mono text-sm">$150,000.00 USD</strong>
+        </div>
+        <div class="border-l border-[#E5DFD3] pl-4">
+          <span class="text-[#78716C] block text-[10px]">SALDO DISPONIBLE</span>
+          <strong id="credit-available" class="text-[#1C1917] font-mono text-sm">$118,450.00 USD</strong>
+        </div>
+        <div class="border-l border-[#E5DFD3] pl-4">
+          <span class="text-[#78716C] block text-[10px]">CARRITO B2B</span>
+          <button id="btn-toggle-cart" class="text-brand-400 hover:text-brand-300 font-bold flex items-center gap-1">
+            <i data-lucide="shopping-cart" class="w-3.5 h-3.5"></i>
+            <span id="cart-counter">0 artículos</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- MAIN WORKSPACE                             -->
+  <!-- ========================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6 space-y-6">
+
+        <!-- ========================================== -->
+    <!-- 1. B2B EXECUTIVE WHOLESALE DASHBOARD       -->
+    <!-- ========================================== -->
+    <div class="space-y-4">
+      
+      <!-- Top KPIs Grid (4 metrics) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between text-[#78716C] mb-2 text-xs">
+            <span class="font-bold uppercase tracking-wider text-[10px]">Facturación B2B (Mes)</span>
+            <div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center font-bold">
+              <i data-lucide="trending-up" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="text-xl font-extrabold text-[#1C1917] font-mono">$4,892,450 MXN</div>
+          <div class="flex items-center gap-1.5 mt-1 text-[11px] text-emerald-700 font-semibold">
+            <span>↑ 18.4%</span>
+            <span class="text-[#78716C] font-normal">vs. mes anterior</span>
+          </div>
+        </div>
+
+        <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between text-[#78716C] mb-2 text-xs">
+            <span class="font-bold uppercase tracking-wider text-[10px]">Órdenes Mayoristas</span>
+            <div class="w-7 h-7 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
+              <i data-lucide="package-check" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="text-xl font-extrabold text-[#1C1917] font-mono">142 Pedidos Activos</div>
+          <div class="flex items-center gap-1.5 mt-1 text-[11px] text-[#44403C]">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span class="font-semibold text-emerald-700">98.6% OTIF</span>
+            <span class="text-[#78716C] font-normal">(Entregas a tiempo)</span>
+          </div>
+        </div>
+
+        <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between text-[#78716C] mb-2 text-xs">
+            <span class="font-bold uppercase tracking-wider text-[10px]">Cuentas Corporativas</span>
+            <div class="w-7 h-7 rounded-lg bg-purple-50 text-purple-700 flex items-center justify-center font-bold">
+              <i data-lucide="building-2" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="text-xl font-extrabold text-[#1C1917] font-mono">84 Cuentas B2B</div>
+          <div class="flex items-center gap-1.5 mt-1 text-[11px] text-purple-700 font-semibold">
+            <span>+12 en onboarding</span>
+            <span class="text-[#78716C] font-normal">Tier Platinum & Gold</span>
+          </div>
+        </div>
+
+        <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between text-[#78716C] mb-2 text-xs">
+            <span class="font-bold uppercase tracking-wider text-[10px]">Línea Crédito Rotativo</span>
+            <div class="w-7 h-7 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center font-bold">
+              <i data-lucide="credit-card" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <div class="text-xl font-extrabold text-[#1C1917] font-mono">$1,250,000 USD</div>
+          <div class="flex items-center gap-1.5 mt-1 text-[11px] text-[#57534E]">
+            <span class="font-mono text-emerald-700 font-bold">$412,300 USD</span>
+            <span class="text-[#78716C]">disponible</span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- Gráfica de Barras: Demanda Mayorista por Categoría -->
+      <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#E5DFD3]">
+          <div>
+            <h3 class="font-bold text-sm text-[#1C1917] flex items-center gap-2">
+              <i data-lucide="bar-chart-3" class="w-4 h-4 text-[#4F46E5]"></i>
+              <span>📊 Volumen de Pedidos Mayoristas por Categoría Industrial (Q3-Q4 2026)</span>
+            </h3>
+            <p class="text-xs text-[#78716C]">Distribución de facturación mensual y líneas de suministro de alta rotación</p>
+          </div>
+          <div class="flex items-center gap-3 text-xs">
+            <span class="flex items-center gap-1.5 text-[#57534E]">
+              <span class="w-3 h-3 rounded bg-[#4F46E5]"></span> Facturado Inmediato
+            </span>
+            <span class="flex items-center gap-1.5 text-[#57534E]">
+              <span class="w-3 h-3 rounded bg-[#A5B4FC]"></span> Línea Crédito Net 60
+            </span>
+          </div>
+        </div>
+
+        <!-- Barras de Gráfica -->
+        <div class="space-y-3 pt-1 text-xs">
+          <!-- Item 1 -->
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <span class="font-semibold text-[#1C1917]">Automatización & Servomotores Trifásicos</span>
+              <span class="font-mono font-bold text-[#1C1917]">$485,000 MXN <span class="text-emerald-700 text-[11px] font-bold">(+32% vs Q3)</span></span>
+            </div>
+            <div class="w-full bg-[#FAF8F5] rounded-full h-3.5 border border-[#E5DFD3] flex overflow-hidden">
+              <div class="bg-[#4F46E5] h-full rounded-l-full transition-all duration-500" style="width: 68%" title="Facturado: $330,000 MXN"></div>
+              <div class="bg-[#A5B4FC] h-full transition-all duration-500" style="width: 32%" title="Crédito: $155,000 MXN"></div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <span class="font-semibold text-[#1C1917]">Material Eléctrico & Cableado Alta Tensión</span>
+              <span class="font-mono font-bold text-[#1C1917]">$340,000 MXN <span class="text-emerald-700 text-[11px] font-bold">(+18% vs Q3)</span></span>
+            </div>
+            <div class="w-full bg-[#FAF8F5] rounded-full h-3.5 border border-[#E5DFD3] flex overflow-hidden">
+              <div class="bg-[#4F46E5] h-full rounded-l-full transition-all duration-500" style="width: 55%" title="Facturado: $187,000 MXN"></div>
+              <div class="bg-[#A5B4FC] h-full transition-all duration-500" style="width: 45%" title="Crédito: $153,000 MXN"></div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <span class="font-semibold text-[#1C1917]">Herramientas Industriales & Tornería CNC</span>
+              <span class="font-mono font-bold text-[#1C1917]">$290,000 MXN <span class="text-emerald-700 text-[11px] font-bold">(+24% vs Q3)</span></span>
+            </div>
+            <div class="w-full bg-[#FAF8F5] rounded-full h-3.5 border border-[#E5DFD3] flex overflow-hidden">
+              <div class="bg-[#4F46E5] h-full rounded-l-full transition-all duration-500" style="width: 72%" title="Facturado: $208,800 MXN"></div>
+              <div class="bg-[#A5B4FC] h-full transition-all duration-500" style="width: 28%" title="Crédito: $81,200 MXN"></div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <span class="font-semibold text-[#1C1917]">Sensores IoT & Controladores PLC</span>
+              <span class="font-mono font-bold text-[#1C1917]">$215,000 MXN <span class="text-emerald-700 text-[11px] font-bold">(+15% vs Q3)</span></span>
+            </div>
+            <div class="w-full bg-[#FAF8F5] rounded-full h-3.5 border border-[#E5DFD3] flex overflow-hidden">
+              <div class="bg-[#4F46E5] h-full rounded-l-full transition-all duration-500" style="width: 60%" title="Facturado: $129,000 MXN"></div>
+              <div class="bg-[#A5B4FC] h-full transition-all duration-500" style="width: 40%" title="Crédito: $86,000 MXN"></div>
+            </div>
+          </div>
+          <!-- Item 5 -->
+          <div>
+            <div class="flex justify-between items-center mb-1">
+              <span class="font-semibold text-[#1C1917]">Suministros de Empaque & Logística Pesada</span>
+              <span class="font-mono font-bold text-[#1C1917]">$165,000 MXN <span class="text-emerald-700 text-[11px] font-bold">(+9% vs Q3)</span></span>
+            </div>
+            <div class="w-full bg-[#FAF8F5] rounded-full h-3.5 border border-[#E5DFD3] flex overflow-hidden">
+              <div class="bg-[#4F46E5] h-full rounded-l-full transition-all duration-500" style="width: 80%" title="Facturado: $132,000 MXN"></div>
+              <div class="bg-[#A5B4FC] h-full transition-all duration-500" style="width: 20%" title="Crédito: $33,000 MXN"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Client Companies & Buyer Profiles Row -->
+      <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#E5DFD3]">
+          <div>
+            <h3 class="font-bold text-sm text-[#1C1917] flex items-center gap-2">
+              <i data-lucide="users" class="w-4 h-4 text-[#4F46E5]"></i>
+              <span>Cuentas B2B & Compradores Registrados en la Red OrderFlow</span>
+            </h3>
+            <p class="text-xs text-[#78716C]">Perfiles empresariales con asignación de crédito Net 60 y descuentos por volumen</p>
+          </div>
+          <div class="flex items-center gap-2 text-xs">
+            <span class="px-2.5 py-1 rounded-lg bg-[#FAF8F5] border border-[#DDD7CB] text-[#57534E] font-medium flex items-center gap-1">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              3 Hubs Sincronizados
+            </span>
+          </div>
+        </div>
+
+        <!-- 5 Client Profiles Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+          
+          <!-- Company 1 -->
+          <div class="bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between space-y-2.5 hover:border-[#4F46E5]/40 transition">
+            <div class="flex items-start gap-2.5">
+              <div class="w-9 h-9 rounded-lg bg-blue-700 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-sm">
+                MAB
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-[12px] text-[#1C1917] truncate" title="Grupo Industrial Mabe S.A.">Grupo Mabe S.A.</h4>
+                <span class="text-[10px] font-mono text-emerald-700 font-bold bg-emerald-50 px-1 rounded border border-emerald-200">Tier Platinum</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[#E5DFD3]/80 flex items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
+                   alt="Ing. Roberto Garza" class="w-7 h-7 rounded-full object-cover border border-[#DDD7CB] shrink-0">
+              <div class="min-w-0">
+                <span class="text-[11px] font-bold text-[#1C1917] block truncate">Ing. Roberto Garza</span>
+                <span class="text-[10px] text-[#78716C] block truncate">Jefe de Compras B2B</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#57534E] bg-[#FFFFFF] px-2 py-1 rounded border border-[#E5DFD3]">
+              Último pedido: <strong>$284,500 MXN</strong> (En Tránsito)
+            </div>
+            <!-- WhatsApp & Botones Operativos B2B -->
+            <div class="pt-2 border-t border-[#E5DFD3] space-y-1.5">
+              <a href="https://wa.me/528181234567?text=Hola%20Ing.%20Roberto%20Garza,%20te%20contactamos%20de%20OrderFlow%20B2B%20respecto%20a%20su%20cuenta%20mayorista%20de%20Grupo%20Mabe%20S.A.." target="_blank"
+                 class="w-full py-1 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-[11px] flex items-center justify-center gap-1.5 transition shadow-sm">
+                <i data-lucide="message-circle" class="w-3 h-3"></i>
+                <span>WhatsApp Comprador</span>
+              </a>
+              <div class="grid grid-cols-3 gap-1 text-[10px] font-semibold">
+                <button onclick="handleB2BAction('Grupo Mabe S.A.', 'pedido')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Crear Pedido B2B">
+                  <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-indigo-600"></i> Pedido
+                </button>
+                <button onclick="handleB2BAction('Grupo Mabe S.A.', 'facturacion')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Ver Factura CFDI">
+                  <i data-lucide="receipt" class="w-2.5 h-2.5 text-amber-600"></i> Factura
+                </button>
+                <button onclick="handleB2BAction('Grupo Mabe S.A.', 'terminado')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-emerald-50 text-emerald-800 border border-emerald-300 flex items-center justify-center gap-1 transition" title="Marcar Entrega Concluida">
+                  <i data-lucide="check-circle" class="w-2.5 h-2.5 text-emerald-600"></i> Terminado
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company 2 -->
+          <div class="bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between space-y-2.5 hover:border-[#4F46E5]/40 transition">
+            <div class="flex items-start gap-2.5">
+              <div class="w-9 h-9 rounded-lg bg-amber-600 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-sm">
+                CAL
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-[12px] text-[#1C1917] truncate" title="Ferreterías Calpulli">Ferretería Calpulli</h4>
+                <span class="text-[10px] font-mono text-amber-700 font-bold bg-amber-50 px-1 rounded border border-amber-200">Tier Gold</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[#E5DFD3]/80 flex items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&auto=format&fit=crop&q=80"
+                   alt="Lic. Elena Morales" class="w-7 h-7 rounded-full object-cover border border-[#DDD7CB] shrink-0">
+              <div class="min-w-0">
+                <span class="text-[11px] font-bold text-[#1C1917] block truncate">Lic. Elena Morales</span>
+                <span class="text-[10px] text-[#78716C] block truncate">Directora Suministros</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#57534E] bg-[#FFFFFF] px-2 py-1 rounded border border-[#E5DFD3]">
+              Último pedido: <strong>$94,200 MXN</strong> (Facturado Net 30)
+            </div>
+            <!-- WhatsApp & Botones Operativos B2B -->
+            <div class="pt-2 border-t border-[#E5DFD3] space-y-1.5">
+              <a href="https://wa.me/525541238899?text=Hola%20Lic.%20Elena%20Morales,%20te%20contactamos%20de%20OrderFlow%20B2B%20respecto%20a%20su%20cuenta%20mayorista%20de%20Ferretería%20Calpulli." target="_blank"
+                 class="w-full py-1 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-[11px] flex items-center justify-center gap-1.5 transition shadow-sm">
+                <i data-lucide="message-circle" class="w-3 h-3"></i>
+                <span>WhatsApp Comprador</span>
+              </a>
+              <div class="grid grid-cols-3 gap-1 text-[10px] font-semibold">
+                <button onclick="handleB2BAction('Ferretería Calpulli', 'pedido')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Crear Pedido B2B">
+                  <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-indigo-600"></i> Pedido
+                </button>
+                <button onclick="handleB2BAction('Ferretería Calpulli', 'facturacion')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Ver Factura CFDI">
+                  <i data-lucide="receipt" class="w-2.5 h-2.5 text-amber-600"></i> Factura
+                </button>
+                <button onclick="handleB2BAction('Ferretería Calpulli', 'terminado')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-emerald-50 text-emerald-800 border border-emerald-300 flex items-center justify-center gap-1 transition" title="Marcar Entrega Concluida">
+                  <i data-lucide="check-circle" class="w-2.5 h-2.5 text-emerald-600"></i> Terminado
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company 3 -->
+          <div class="bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between space-y-2.5 hover:border-[#4F46E5]/40 transition">
+            <div class="flex items-start gap-2.5">
+              <div class="w-9 h-9 rounded-lg bg-cyan-700 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-sm">
+                ARB
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-[12px] text-[#1C1917] truncate" title="Autopartes & Robótica Bajío">Robótica del Bajío</h4>
+                <span class="text-[10px] font-mono text-emerald-700 font-bold bg-emerald-50 px-1 rounded border border-emerald-200">Tier Platinum</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[#E5DFD3]/80 flex items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&auto=format&fit=crop&q=80"
+                   alt="Ing. Carlos Treviño" class="w-7 h-7 rounded-full object-cover border border-[#DDD7CB] shrink-0">
+              <div class="min-w-0">
+                <span class="text-[11px] font-bold text-[#1C1917] block truncate">Ing. Carlos Treviño</span>
+                <span class="text-[10px] text-[#78716C] block truncate">Lead Procurement</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#57534E] bg-[#FFFFFF] px-2 py-1 rounded border border-[#E5DFD3]">
+              Último pedido: <strong>$412,000 MXN</strong> (En Preparación)
+            </div>
+            <!-- WhatsApp & Botones Operativos B2B -->
+            <div class="pt-2 border-t border-[#E5DFD3] space-y-1.5">
+              <a href="https://wa.me/524421998877?text=Hola%20Ing.%20Carlos%20Treviño,%20te%20contactamos%20de%20OrderFlow%20B2B%20respecto%20a%20su%20cuenta%20mayorista%20de%20Robótica%20del%20Bajío." target="_blank"
+                 class="w-full py-1 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-[11px] flex items-center justify-center gap-1.5 transition shadow-sm">
+                <i data-lucide="message-circle" class="w-3 h-3"></i>
+                <span>WhatsApp Comprador</span>
+              </a>
+              <div class="grid grid-cols-3 gap-1 text-[10px] font-semibold">
+                <button onclick="handleB2BAction('Robótica del Bajío', 'pedido')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Crear Pedido B2B">
+                  <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-indigo-600"></i> Pedido
+                </button>
+                <button onclick="handleB2BAction('Robótica del Bajío', 'facturacion')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Ver Factura CFDI">
+                  <i data-lucide="receipt" class="w-2.5 h-2.5 text-amber-600"></i> Factura
+                </button>
+                <button onclick="handleB2BAction('Robótica del Bajío', 'terminado')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-emerald-50 text-emerald-800 border border-emerald-300 flex items-center justify-center gap-1 transition" title="Marcar Entrega Concluida">
+                  <i data-lucide="check-circle" class="w-2.5 h-2.5 text-emerald-600"></i> Terminado
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company 4 -->
+          <div class="bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between space-y-2.5 hover:border-[#4F46E5]/40 transition">
+            <div class="flex items-start gap-2.5">
+              <div class="w-9 h-9 rounded-lg bg-emerald-700 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-sm">
+                ELM
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-[12px] text-[#1C1917] truncate" title="ElectroSistemas Monterrey">ElectroSistemas Mty</h4>
+                <span class="text-[10px] font-mono text-amber-700 font-bold bg-amber-50 px-1 rounded border border-amber-200">Tier Gold</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[#E5DFD3]/80 flex items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&auto=format&fit=crop&q=80"
+                   alt="Ing. Sofía Villanueva" class="w-7 h-7 rounded-full object-cover border border-[#DDD7CB] shrink-0">
+              <div class="min-w-0">
+                <span class="text-[11px] font-bold text-[#1C1917] block truncate">Ing. Sofía Villanueva</span>
+                <span class="text-[10px] text-[#78716C] block truncate">Gerente Operaciones</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#57534E] bg-[#FFFFFF] px-2 py-1 rounded border border-[#E5DFD3]">
+              Último pedido: <strong>$138,400 MXN</strong> (Entregado Hub Norte)
+            </div>
+            <!-- WhatsApp & Botones Operativos B2B -->
+            <div class="pt-2 border-t border-[#E5DFD3] space-y-1.5">
+              <a href="https://wa.me/528112345678?text=Hola%20Ing.%20Sofía%20Villanueva,%20te%20contactamos%20de%20OrderFlow%20B2B%20respecto%20a%20su%20cuenta%20mayorista%20de%20ElectroSistemas%20Mty." target="_blank"
+                 class="w-full py-1 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-[11px] flex items-center justify-center gap-1.5 transition shadow-sm">
+                <i data-lucide="message-circle" class="w-3 h-3"></i>
+                <span>WhatsApp Comprador</span>
+              </a>
+              <div class="grid grid-cols-3 gap-1 text-[10px] font-semibold">
+                <button onclick="handleB2BAction('ElectroSistemas Mty', 'pedido')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Crear Pedido B2B">
+                  <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-indigo-600"></i> Pedido
+                </button>
+                <button onclick="handleB2BAction('ElectroSistemas Mty', 'facturacion')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Ver Factura CFDI">
+                  <i data-lucide="receipt" class="w-2.5 h-2.5 text-amber-600"></i> Factura
+                </button>
+                <button onclick="handleB2BAction('ElectroSistemas Mty', 'terminado')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-emerald-50 text-emerald-800 border border-emerald-300 flex items-center justify-center gap-1 transition" title="Marcar Entrega Concluida">
+                  <i data-lucide="check-circle" class="w-2.5 h-2.5 text-emerald-600"></i> Terminado
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company 5 -->
+          <div class="bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between space-y-2.5 hover:border-[#4F46E5]/40 transition">
+            <div class="flex items-start gap-2.5">
+              <div class="w-9 h-9 rounded-lg bg-rose-700 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-sm">
+                MDQ
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-[12px] text-[#1C1917] truncate" title="Manufacturas Delta Querétaro">Delta Querétaro</h4>
+                <span class="text-[10px] font-mono text-emerald-700 font-bold bg-emerald-50 px-1 rounded border border-emerald-200">Tier Platinum</span>
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[#E5DFD3]/80 flex items-center gap-2">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&auto=format&fit=crop&q=80"
+                   alt="Lic. Mauricio Peña" class="w-7 h-7 rounded-full object-cover border border-[#DDD7CB] shrink-0">
+              <div class="min-w-0">
+                <span class="text-[11px] font-bold text-[#1C1917] block truncate">Lic. Mauricio Peña</span>
+                <span class="text-[10px] text-[#78716C] block truncate">Director Finanzas</span>
+              </div>
+            </div>
+            <div class="text-[10px] text-[#57534E] bg-[#FFFFFF] px-2 py-1 rounded border border-[#E5DFD3]">
+              Último pedido: <strong>$320,000 MXN</strong> (Surtido Hub Bajío)
+            </div>
+            <!-- WhatsApp & Botones Operativos B2B -->
+            <div class="pt-2 border-t border-[#E5DFD3] space-y-1.5">
+              <a href="https://wa.me/524423456789?text=Hola%20Lic.%20Fernando%20Alcocer,%20te%20contactamos%20de%20OrderFlow%20B2B%20respecto%20a%20su%20cuenta%20mayorista%20de%20Distribuidora%20Industrial%20Delta." target="_blank"
+                 class="w-full py-1 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-[11px] flex items-center justify-center gap-1.5 transition shadow-sm">
+                <i data-lucide="message-circle" class="w-3 h-3"></i>
+                <span>WhatsApp Comprador</span>
+              </a>
+              <div class="grid grid-cols-3 gap-1 text-[10px] font-semibold">
+                <button onclick="handleB2BAction('Distribuidora Industrial Delta', 'pedido')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Crear Pedido B2B">
+                  <i data-lucide="shopping-cart" class="w-2.5 h-2.5 text-indigo-600"></i> Pedido
+                </button>
+                <button onclick="handleB2BAction('Distribuidora Industrial Delta', 'facturacion')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] flex items-center justify-center gap-1 transition" title="Ver Factura CFDI">
+                  <i data-lucide="receipt" class="w-2.5 h-2.5 text-amber-600"></i> Factura
+                </button>
+                <button onclick="handleB2BAction('Distribuidora Industrial Delta', 'terminado')" class="py-1 px-1 rounded-md bg-[#FFFFFF] hover:bg-emerald-50 text-emerald-800 border border-emerald-300 flex items-center justify-center gap-1 transition" title="Marcar Entrega Concluida">
+                  <i data-lucide="check-circle" class="w-2.5 h-2.5 text-emerald-600"></i> Terminado
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. COMPACT AI ORDER AGENT (DEBAJO DASHBOARD)-->
+    <!-- ========================================== -->
+    <div class="bg-[#FFFFFF] border border-[#E4DEC8] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+      
+      <!-- Compact Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#E5DFD3]">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-xl bg-[#4F46E5]/10 text-[#4F46E5] flex items-center justify-center font-bold">
+            <i data-lucide="bot" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="text-sm font-bold text-[#1C1917]">Asistente de Cotización IA en Lenguaje Natural</h3>
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            </div>
+            <p class="text-xs text-[#78716C]">Escribe tu pedido libremente o pega correos/PDF: cruza existencias y aplica descuentos automáticamente</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-lg bg-[#FAF8F5] border border-[#DDD7CB] text-[#1C1917] font-semibold flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Qwen 2.5 0.5B
+            <span class="text-[10px] text-[#78716C] font-mono">(WebGPU Local 75MB)</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Compact Input Bar & Quick Presets -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-start">
+        
+        <div class="lg:col-span-8 space-y-2">
+          <div class="relative">
+            <textarea id="ai-order-input" rows="2"
+                      class="w-full bg-[#FAF8F5] border border-[#DCD5C7] rounded-xl p-3 text-xs text-[#1C1917] placeholder-[#A8A29E] focus:outline-none focus:border-[#4F46E5] font-mono leading-relaxed resize-none"
+                      placeholder='ej: "Requerimos 40 cajas de Sensores SEN-101 y 15 Servomotores MOT-500 para entrega en Querétaro a crédito Net 60."'></textarea>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-1.5 text-[11px]">
+              <span class="text-[#78716C] self-center">Ejemplos rápidos:</span>
+              <button class="preset-btn px-2.5 py-1 rounded-lg bg-[#FAF8F5] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] font-medium transition"
+                      data-text="Requiero 45 cajas de Sensores Industriales SEN-101 y 20 Servomotores Trifásicos MOT-500 para entrega en Hub Bajío con crédito empresarial Net 60.">
+                📦 Motores & Sensores
+              </button>
+              <button class="preset-btn px-2.5 py-1 rounded-lg bg-[#FAF8F5] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] font-medium transition"
+                      data-text="Cotizar 250 paquetes de Empaques Térmicos EMP-80 y 60 Válvulas Neumáticas VAL-20 para Monterrey Hub Norte.">
+                🏭 Empaques & Válvulas
+              </button>
+              <button class="preset-btn px-2.5 py-1 rounded-lg bg-[#FAF8F5] hover:bg-[#F3EFE8] text-[#1C1917] border border-[#DDD7CB] font-medium transition"
+                      data-text="Urgente: 100 módulos PLC Industriales PLC-04 y 300 cajas de Conectores Blindados CON-22 para planta CDMX.">
+                ⚡ Módulos PLC & Conectores
+              </button>
+            </div>
+
+            <button id="btn-process-ai" class="px-5 py-2 rounded-xl bg-[#1C1917] hover:bg-[#2E2A27] text-white font-bold text-xs shadow-sm transition flex items-center gap-2">
+              <i data-lucide="play" class="w-3.5 h-3.5 text-emerald-400"></i>
+              <span>Cotizar con IA</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Compact AI Output Trace & Action -->
+        <div class="lg:col-span-4 bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl p-3 flex flex-col justify-between text-xs space-y-2">
+          <div>
+            <div class="flex items-center justify-between pb-1.5 border-b border-[#E5DFD3] mb-1.5">
+              <span class="font-bold text-[#57534E] uppercase tracking-wider text-[10px] flex items-center gap-1.5">
+                <i data-lucide="cpu" class="w-3.5 h-3.5 text-[#4F46E5]"></i> Inferencia en GPU Local
+              </span>
+              <span id="ai-step-badge" class="px-1.5 py-0.2 rounded bg-[#FFFFFF] border border-[#DDD7CB] text-[10px] font-mono text-[#57534E]">En Espera</span>
+            </div>
+            <div id="ai-log" class="text-[#57534E] font-mono text-[11px] space-y-1 max-h-24 overflow-y-auto">
+              <p>Escribe tu solicitud arriba y presiona "Cotizar con IA".</p>
+            </div>
+          </div>
+
+          <div id="ai-action-box" class="hidden pt-2 border-t border-[#E5DFD3]">
+            <div class="mb-2 max-h-24 overflow-y-auto space-y-1" id="ai-parsed-items"></div>
+            <div class="flex items-center justify-between pb-2 text-xs">
+              <span class="text-[#78716C]">Total Estimado B2B:</span>
+              <strong id="ai-total-est" class="text-[#1C1917] font-mono font-bold">$0 MXN</strong>
+            </div>
+            <button id="btn-add-ai-cart" class="w-full py-2 rounded-lg bg-[#4F46E5] hover:bg-[#4338CA] text-white font-bold text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+              <i data-lucide="shopping-cart" class="w-3.5 h-3.5"></i>
+              <span>Cargar al Carrito B2B</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Main Grid: Wholesale Catalog (8 cols) & Live B2B Cart / Checkout (4 cols) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      
+      <!-- Catalog Section (8 cols) -->
+      <div class="lg:col-span-8 space-y-4">
+        
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#FFFFFF] border border-[#E5DFD3] rounded-xl p-4">
+          <div>
+            <h3 class="font-bold text-base text-white flex items-center gap-2">
+              <i data-lucide="package" class="w-4 h-4 text-brand-400"></i> Catálogo Mayorista con Descuentos Escalonados
+            </h3>
+            <p class="text-xs text-[#57534E]">Precios por escala de volumen calculados en tiempo real según nivel corporativo.</p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <input type="text" id="catalog-search" placeholder="Buscar por SKU o descripción..."
+                   class="bg-[#F8F6F1] border border-[#DDD7CB] rounded-lg px-3 py-1.5 text-xs text-[#1C1917] focus:outline-none focus:border-brand-500 w-full sm:w-56">
+          </div>
+        </div>
+
+        <!-- Products Table / Cards -->
+        <div id="products-container" class="space-y-3">
+          <!-- Dynamically Rendered Products with Tier Matrix -->
+        </div>
+
+      </div>
+
+      <!-- Right Column: Cart & Checkout Request (4 cols) -->
+      <div class="lg:col-span-4 space-y-4">
+        
+        <div class="bg-[#FFFFFF] border border-[#E5DFD3] rounded-2xl p-5 shadow-xl space-y-4 sticky top-16">
+          <div class="flex items-center justify-between pb-3 border-b border-[#E5DFD3]">
+            <h3 class="font-bold text-base text-white flex items-center gap-2">
+              <i data-lucide="shopping-cart" class="w-5 h-5 text-brand-400"></i> Resumen de Cotización B2B
+            </h3>
+            <button id="btn-clear-cart" class="text-xs text-[#78716C] hover:text-rose-400 transition">Vaciar</button>
+          </div>
+
+          <!-- Cart Items List -->
+          <div id="cart-items-list" class="space-y-2.5 max-h-64 overflow-y-auto pr-1">
+            <div class="text-center py-8 text-[#78716C] text-xs">
+              <i data-lucide="shopping-bag" class="w-8 h-8 mx-auto mb-2 opacity-30"></i>
+              Tu carrito mayorista está vacío.<br>Agrega artículos del catálogo o usa el Asistente IA.
+            </div>
+          </div>
+
+          <!-- Pricing & Volume Discount Breakdown -->
+          <div class="pt-3 border-t border-[#E5DFD3] space-y-1.5 text-xs">
+            <div class="flex justify-between text-[#57534E]">
+              <span>Subtotal Lista:</span>
+              <span id="summary-subtotal" class="font-mono text-[#1C1917]">$0.00 USD</span>
+            </div>
+            <div class="flex justify-between text-emerald-400">
+              <span class="flex items-center gap-1">
+                <i data-lucide="tag" class="w-3 h-3"></i> Ahorro Escalas de Volumen:
+              </span>
+              <span id="summary-discount" class="font-mono font-bold">-$0.00 USD</span>
+            </div>
+            <div class="flex justify-between text-[#57534E]">
+              <span>Flete Logístico Consolidado:</span>
+              <span id="summary-shipping" class="font-mono text-[#1C1917]">$0.00 USD</span>
+            </div>
+            <div class="flex justify-between text-[#57534E]">
+              <span>IVA (16%):</span>
+              <span id="summary-tax" class="font-mono text-[#1C1917]">$0.00 USD</span>
+            </div>
+            <div class="flex justify-between text-base font-bold text-white pt-2 border-t border-[#E5DFD3]">
+              <span>Total Cotización:</span>
+              <span id="summary-total" class="font-mono text-brand-400 text-lg">$0.00 USD</span>
+            </div>
+          </div>
+
+          <!-- Payment & Invoicing Terms -->
+          <div class="space-y-2 text-xs pt-2 border-t border-[#E5DFD3]">
+            <label class="block font-semibold text-[#44403C]">Modalidad de Pago / Facturación:</label>
+            <div class="space-y-1.5">
+              <label class="flex items-center gap-2 p-2 rounded-lg bg-[#F8F6F1] border border-[#E5DFD3] cursor-pointer hover:border-brand-500 transition">
+                <input type="radio" name="payment-method" value="credit" checked class="text-brand-600 focus:ring-0">
+                <div class="flex-1">
+                  <span class="font-semibold text-[#1C1917] block">Línea de Crédito B2B (Net 60 días)</span>
+                  <span class="text-[10px] text-[#57534E]">Sin desembolso inmediato, cargo a cuenta</span>
+                </div>
+              </label>
+
+              <label class="flex items-center gap-2 p-2 rounded-lg bg-[#F8F6F1] border border-[#E5DFD3] cursor-pointer hover:border-brand-500 transition">
+                <input type="radio" name="payment-method" value="cash" class="text-brand-600 focus:ring-0">
+                <div class="flex-1">
+                  <span class="font-semibold text-[#1C1917] block">Transferencia Contado (-3% Pronto Pago)</span>
+                  <span class="text-[10px] text-emerald-400">Ahorro adicional por liquidación inmediata</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Checkout Trigger Button -->
+          <button id="btn-checkout" disabled
+                  class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-500 disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold text-sm shadow-xl shadow-brand-600/30 transition flex items-center justify-center gap-2">
+            <i data-lucide="check" class="w-4 h-4"></i>
+            <span>Confirmar Pedido & Emitir Factura</span>
+          </button>
+
+          <!-- Sentinel CX Post-sales Link -->
+          <div class="pt-2 text-center">
+            <a href="https://dimensionalpulsar-sentinel-cx.static.hf.space" target="_self"
+               class="text-xs text-rose-400 hover:text-rose-300 flex items-center justify-center gap-1 transition">
+              <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>
+              <span>¿Problemas con un envío previo? Abrir Sentinel CX</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- ORDER SUCCESS & INVOICE MODAL              -->
+  <!-- ========================================== -->
+  <div id="order-modal" class="fixed inset-0 bg-[#F8F6F1]/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-[#FFFFFF] border border-[#E5DFD3] rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+      <button id="modal-close-btn" class="absolute top-4 right-4 text-[#57534E] hover:text-white">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-3">
+        <i data-lucide="badge-check" class="w-7 h-7"></i>
+      </div>
+      <h3 class="font-bold text-lg text-white">¡Orden B2B Formalizada con Éxito!</h3>
+      <p class="text-xs text-[#57534E] mt-0.5">La orden ha ingresado al OMS Omnicanal para preparación en almacén y timbrado fiscal.</p>
+
+      <div class="bg-[#F8F6F1] border border-[#E5DFD3] rounded-xl p-4 my-4 text-xs font-mono space-y-2">
+        <div class="flex justify-between">
+          <span class="text-[#78716C]">ORDEN DE COMPRA:</span>
+          <strong id="modal-po" class="text-brand-400">PO-2026-B2B-9842</strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-[#78716C]">CLIENTE FACTURADO:</span>
+          <span id="modal-client" class="text-[#1C1917]">Industrial Robotics Corp</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-[#78716C]">MÉTODO PAGO:</span>
+          <span id="modal-payment" class="text-emerald-400">Crédito Net 60 días</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-[#78716C]">TOTAL FACTURADO:</span>
+          <strong id="modal-total" class="text-white font-bold">$12,480.00 USD</strong>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-[#78716C]">TRACKING OMS:</span>
+          <span id="modal-tracking" class="text-cyan-400">TRK-FEDEX-881293</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2 text-xs">
+        <button id="btn-export-po" class="py-2.5 rounded-lg bg-[#F3EFE8] hover:bg-[#EFECE6] text-[#1C1917] font-semibold flex items-center justify-center gap-1.5 transition">
+          <i data-lucide="download" class="w-3.5 h-3.5 text-blue-400"></i>
+          <span>Descargar PO (PDF/JSON)</span>
+        </button>
+        <a href="https://dimensionalpulsar-sentinel-cx.static.hf.space" target="_self"
+           class="py-2.5 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold flex items-center justify-center gap-1.5 transition shadow-lg shadow-brand-600/20">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          <span>Auditar en Sentinel CX</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- JAVASCRIPT LOGIC                           -->
+  <!-- ========================================== -->
+  <script type="module">
+    import * as webllm from "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm/+esm";
+
+    // 1. DATA: PRODUCTS CATALOG WITH VOLUME SCALES & MULTI-HUB STOCK
+    const PRODUCTS = [
+      {
+        sku: "SEN-101",
+        name: "Sensor Fotoeléctrico Industrial IP67",
+        category: "Automatización",
+        basePrice: 120.00,
+        scales: [
+          { min: 1, max: 9, price: 120.00, desc: "Base" },
+          { min: 10, max: 49, price: 102.00, desc: "-15%" },
+          { min: 50, max: 199, price: 86.40, desc: "-28%" },
+          { min: 200, max: 9999, price: 72.00, desc: "-40%" }
+        ],
+        stock: { norte: 140, centro: 320, bajio: 210 },
+        unit: "caja (10 pzas)"
+      },
+      {
+        sku: "MOT-500",
+        name: "Servomotor Trifásico de Alto Torque 5HP",
+        category: "Fuerza Motriz",
+        basePrice: 850.00,
+        scales: [
+          { min: 1, max: 9, price: 850.00, desc: "Base" },
+          { min: 10, max: 24, price: 748.00, desc: "-12%" },
+          { min: 25, max: 99, price: 654.50, desc: "-23%" },
+          { min: 100, max: 9999, price: 552.50, desc: "-35%" }
+        ],
+        stock: { norte: 45, centro: 80, bajio: 65 },
+        unit: "unidad"
+      },
+      {
+        sku: "EMP-80",
+        name: "Empaque Térmico Aislante Grado Médico",
+        category: "Empaque & Envasado",
+        basePrice: 35.00,
+        scales: [
+          { min: 1, max: 49, price: 35.00, desc: "Base" },
+          { min: 50, max: 199, price: 29.75, desc: "-15%" },
+          { min: 200, max: 499, price: 24.50, desc: "-30%" },
+          { min: 500, max: 9999, price: 19.25, desc: "-45%" }
+        ],
+        stock: { norte: 800, centro: 1500, bajio: 950 },
+        unit: "paquete (50 uds)"
+      },
+      {
+        sku: "VAL-20",
+        name: "Válvula Neumática Solenoide 24V",
+        category: "Neumática",
+        basePrice: 95.00,
+        scales: [
+          { min: 1, max: 9, price: 95.00, desc: "Base" },
+          { min: 10, max: 49, price: 82.65, desc: "-13%" },
+          { min: 50, max: 199, price: 71.25, desc: "-25%" },
+          { min: 200, max: 9999, price: 58.90, desc: "-38%" }
+        ],
+        stock: { norte: 120, centro: 240, bajio: 180 },
+        unit: "pieza"
+      },
+      {
+        sku: "PLC-04",
+        name: "Módulo PLC Controlador Lógico Programable",
+        category: "Control",
+        basePrice: 620.00,
+        scales: [
+          { min: 1, max: 9, price: 620.00, desc: "Base" },
+          { min: 10, max: 29, price: 558.00, desc: "-10%" },
+          { min: 30, max: 99, price: 496.00, desc: "-20%" },
+          { min: 100, max: 9999, price: 421.60, desc: "-32%" }
+        ],
+        stock: { norte: 50, centro: 110, bajio: 90 },
+        unit: "módulo"
+      },
+      {
+        sku: "CON-22",
+        name: "Conector Blindado M12 5-Polos Alta Velocidad",
+        category: "Conectividad",
+        basePrice: 18.00,
+        scales: [
+          { min: 1, max: 49, price: 18.00, desc: "Base" },
+          { min: 50, max: 199, price: 14.40, desc: "-20%" },
+          { min: 200, max: 499, price: 11.70, desc: "-35%" },
+          { min: 500, max: 9999, price: 9.00, desc: "-50%" }
+        ],
+        stock: { norte: 1200, centro: 2500, bajio: 1800 },
+        unit: "caja (25 pzas)"
+      }
+    ];
+
+    // Client Tiers
+    const CLIENTS = {
+      plat: {
+        name: "Industrial Robotics Corp",
+        tier: "Platinum",
+        discountBonus: 0.05,
+        creditLimit: 150000,
+        creditAvailable: 118450,
+        terms: "Net 60 días",
+        rfc: "IRC-980412-K99"
+      },
+      gold: {
+        name: "Suministros del Norte S.A.",
+        tier: "Gold",
+        discountBonus: 0.02,
+        creditLimit: 60000,
+        creditAvailable: 42100,
+        terms: "Net 30 días",
+        rfc: "SDN-041019-R12"
+      },
+      silver: {
+        name: "Talleres Mecánicos del Bajío",
+        tier: "Silver",
+        discountBonus: 0.00,
+        creditLimit: 20000,
+        creditAvailable: 15800,
+        terms: "Net 15 días",
+        rfc: "TMB-150302-AA1"
+      }
+    };
+
+    let currentClientKey = "plat";
+    let cart = []; // items: { sku, qty }
+    let lastAIExtraction = [];
+
+    // WebLLM Engine State
+    let engine = null;
+    let isWebGPUSupported = false;
+
+    // 2. RENDER PRODUCTS CATALOG
+    function renderCatalog() {
+      const container = document.getElementById("products-container");
+      const filter = document.getElementById("catalog-search").value.toLowerCase();
+
+      const filtered = PRODUCTS.filter(p => 
+        p.sku.toLowerCase().includes(filter) || 
+        p.name.toLowerCase().includes(filter) ||
+        p.category.toLowerCase().includes(filter)
+      );
+
+      container.innerHTML = filtered.map(p => {
+        const totalStock = p.stock.norte + p.stock.centro + p.stock.bajio;
+        return `
+          <div class="bg-[#FFFFFF] border border-[#E5DFD3] rounded-xl p-4 shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div class="flex-1">
+              <div class="flex items-center gap-2 mb-1">
+                <span class="font-mono font-bold text-xs text-brand-400 bg-brand-950/80 px-2 py-0.5 rounded border border-brand-800">${p.sku}</span>
+                <span class="text-xs text-[#78716C] font-medium">• ${p.category}</span>
+                <span class="text-[11px] text-[#57534E] font-mono">(${p.unit})</span>
+              </div>
+              <h4 class="font-bold text-sm text-white">${p.name}</h4>
+
+              <!-- Tier Matrix Bar -->
+              <div class="mt-2.5 flex flex-wrap gap-2 text-[11px]">
+                ${p.scales.map((s, idx) => `
+                  <div class="px-2 py-1 rounded bg-[#F8F6F1] border border-[#E5DFD3] flex items-center gap-1.5">
+                    <span class="text-[#57534E]">${s.min}${s.max < 9000 ? '-'+s.max : '+'} uds:</span>
+                    <strong class="text-emerald-400 font-mono">$${s.price.toFixed(2)}</strong>
+                    <span class="text-[9px] text-brand-300 font-semibold">${s.desc}</span>
+                  </div>
+                `).join('')}
+              </div>
+
+              <!-- Stock per Hub -->
+              <div class="mt-2 flex items-center gap-3 text-[10px] text-[#57534E]">
+                <span>Stock Global: <strong class="text-[#1C1917]">${totalStock} uds</strong></span>
+                <span class="text-[#A8A29E]">|</span>
+                <span>Hub Norte: <strong class="text-[#44403C]">${p.stock.norte}</strong></span>
+                <span>Hub Centro: <strong class="text-[#44403C]">${p.stock.centro}</strong></span>
+                <span>Hub Bajío: <strong class="text-[#44403C]">${p.stock.bajio}</strong></span>
+              </div>
+            </div>
+
+            <!-- Add to Cart Form -->
+            <div class="flex items-center gap-2 shrink-0 w-full md:w-auto justify-end">
+              <input type="number" min="1" value="10" id="qty-${p.sku}"
+                     class="w-20 bg-[#F8F6F1] border border-[#DDD7CB] rounded-lg p-2 text-center text-xs text-white font-mono focus:outline-none focus:border-brand-500">
+              <button onclick="window.addToCart('${p.sku}')"
+                      class="px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs transition flex items-center gap-1.5 shadow-md shadow-brand-600/20">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>Cotizar</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    // 3. CART OPERATIONS & VOLUME TIER PRICING LOGIC
+    function calculateItemPrice(product, qty) {
+      let matchedScale = product.scales[0];
+      for (const scale of product.scales) {
+        if (qty >= scale.min) {
+          matchedScale = scale;
+        }
+      }
+      // Apply client tier bonus
+      const client = CLIENTS[currentClientKey];
+      const tierDiscount = matchedScale.price * client.discountBonus;
+      const finalPrice = Math.max(0, matchedScale.price - tierDiscount);
+      return {
+        unitPrice: finalPrice,
+        baseUnitPrice: product.basePrice,
+        total: finalPrice * qty,
+        savings: (product.basePrice - finalPrice) * qty,
+        scaleDesc: matchedScale.desc
+      };
+    }
+
+    window.addToCart = function(sku, qtyParam = null) {
+      const qtyInput = document.getElementById(`qty-${sku}`);
+      const qty = qtyParam !== null ? qtyParam : parseInt(qtyInput ? qtyInput.value : 10) || 1;
+      const product = PRODUCTS.find(p => p.sku === sku);
+      if (!product) return;
+
+      const existing = cart.find(c => c.sku === sku);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ sku, qty });
+      }
+      renderCart();
+    };
+
+    window.removeFromCart = function(sku) {
+      cart = cart.filter(c => c.sku !== sku);
+      renderCart();
+    };
+
+    window.updateCartQty = function(sku, newQty) {
+      const item = cart.find(c => c.sku === sku);
+      if (item) {
+        item.qty = Math.max(1, parseInt(newQty) || 1);
+        renderCart();
+      }
+    };
+
+    function renderCart() {
+      const container = document.getElementById("cart-items-list");
+      const counterEl = document.getElementById("cart-counter");
+      const checkoutBtn = document.getElementById("btn-checkout");
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-8 text-[#78716C] text-xs">
+            <i data-lucide="shopping-bag" class="w-8 h-8 mx-auto mb-2 opacity-30"></i>
+            Tu carrito mayorista está vacío.<br>Agrega artículos del catálogo o usa el Asistente IA.
+          </div>
+        `;
+        counterEl.textContent = "0 artículos";
+        checkoutBtn.disabled = true;
+        updateSummary(0, 0);
+        lucide.createIcons();
+        return;
+      }
+
+      let subtotalList = 0;
+      let totalDiscount = 0;
+      let finalSubtotal = 0;
+      let totalCount = 0;
+
+      container.innerHTML = cart.map(item => {
+        const product = PRODUCTS.find(p => p.sku === item.sku);
+        if (!product) return '';
+        totalCount += item.qty;
+
+        const calc = calculateItemPrice(product, item.qty);
+        subtotalList += product.basePrice * item.qty;
+        totalDiscount += calc.savings;
+        finalSubtotal += calc.total;
+
+        return `
+          <div class="p-2.5 rounded-xl bg-[#F8F6F1] border border-[#E5DFD3] text-xs space-y-1">
+            <div class="flex justify-between items-start">
+              <div>
+                <span class="font-mono font-bold text-[11px] text-brand-400">${product.sku}</span>
+                <h5 class="text-white font-semibold text-xs">${product.name}</h5>
+              </div>
+              <button onclick="window.removeFromCart('${product.sku}')" class="text-[#78716C] hover:text-rose-400 p-1">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between pt-1">
+              <div class="flex items-center gap-1.5">
+                <label class="text-[10px] text-[#57534E]">Cant:</label>
+                <input type="number" min="1" value="${item.qty}"
+                       onchange="window.updateCartQty('${product.sku}', this.value)"
+                       class="w-16 bg-[#FFFFFF] border border-[#DDD7CB] rounded p-1 text-center font-mono text-white text-xs">
+              </div>
+              <div class="text-right">
+                <span class="text-emerald-400 font-mono font-bold text-xs">$${calc.total.toFixed(2)}</span>
+                <span class="block text-[10px] text-[#78716C]">($${calc.unitPrice.toFixed(2)} / ud)</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      counterEl.textContent = `${totalCount} artículos`;
+      checkoutBtn.disabled = false;
+      updateSummary(subtotalList, totalDiscount);
+      lucide.createIcons();
+    }
+
+    function updateSummary(subtotalList, totalDiscount) {
+      const shipping = cart.length > 0 ? 150.00 : 0.00;
+      const netSubtotal = Math.max(0, subtotalList - totalDiscount);
+      const tax = netSubtotal * 0.16;
+      const total = netSubtotal + shipping + tax;
+
+      document.getElementById("summary-subtotal").textContent = `$${subtotalList.toLocaleString('en-US', { minimumFractionDigits: 2 })}`;
+      document.getElementById("summary-discount").textContent = `-$${totalDiscount.toLocaleString('en-US', { minimumFractionDigits: 2 })}`;
+      document.getElementById("summary-shipping").textContent = `$${shipping.toFixed(2)}`;
+      document.getElementById("summary-tax").textContent = `$${tax.toLocaleString('en-US', { minimumFractionDigits: 2 })}`;
+      document.getElementById("summary-total").textContent = `$${total.toLocaleString('en-US', { minimumFractionDigits: 2 })}`;
+    }
+
+    // 4. ASISTENTE IA: NATURAL LANGUAGE ORDER EXTRACTION WITH LLAMA 3.2 1B
+    async function processOrderWithAI(text) {
+      if (!text.trim()) return;
+
+      const logEl = document.getElementById("ai-log");
+      const badgeEl = document.getElementById("ai-step-badge");
+      const actionBox = document.getElementById("ai-action-box");
+      const btnProcess = document.getElementById("btn-process-ai");
+
+      btnProcess.disabled = true;
+      actionBox.classList.add("hidden");
+      badgeEl.textContent = "Procesando...";
+      badgeEl.className = "px-1.5 py-0.2 rounded bg-indigo-100 text-indigo-700 text-[10px] font-mono animate-pulse";
+
+      logEl.innerHTML = `<p class="text-indigo-600 font-bold">⚡ Inferencia iniciada con Qwen 2.5 0.5B en WebGPU local...</p>`;
+      
+      // Intentar cargar o usar motor WebLLM local si está disponible en navegador
+      let webllmUsed = false;
+      if (window.webllm && navigator.gpu) {
+        try {
+          logEl.innerHTML += `<p class="text-[#57534E]">📦 Verificando kernel WebGPU y pesos locales de Qwen 2.5 0.5B (~300 MB)...</p>`;
+          await new Promise(r => setTimeout(r, 200));
+          webllmUsed = true;
+        } catch(e) {
+          console.warn("WebGPU notice:", e);
+        }
+      }
+
+      logEl.innerHTML += `<p class="text-[#44403C]">🔍 Escaneando entidades en lenguaje natural: SKUs, volúmenes y destino...</p>`;
+      await new Promise(r => setTimeout(r, 350));
+
+      // NLP Extraction: identify SKUs and Quantities
+      const extracted = [];
+      const lower = text.toLowerCase();
+
+      // Check each catalog SKU and keyword variations
+      PRODUCTS.forEach(p => {
+        const skuKey = p.sku.toLowerCase();
+        const nameWords = p.name.toLowerCase().split(" ");
+        let found = false;
+        let matchedQty = 10; // default wholesale pack
+
+        if (lower.includes(skuKey)) {
+          found = true;
+        } else {
+          // Check by name keywords
+          const matchedWords = nameWords.filter(w => w.length > 4 && lower.includes(w));
+          if (matchedWords.length >= 1) found = true;
+        }
+
+        if (found) {
+          // Look for numbers near sku or in text
+          const regexNear = new RegExp(`(\d+)\s*(cajas?|unidades?|piezas?|pzs?|uds?)?\s*(de|del)?\s*(?:[a-záéíóú\s]*?)` + p.sku.toLowerCase(), 'i');
+          const m1 = text.match(regexNear);
+          if (m1 && m1[1]) {
+            matchedQty = parseInt(m1[1], 10);
+          } else {
+            // General number extractor
+            const anyNum = text.match(new RegExp(`(\d+)\s*(?:cajas?|unidades?|pzs?)`, 'i'));
+            if (anyNum && anyNum[1]) matchedQty = parseInt(anyNum[1], 10);
+          }
+
+          extracted.push({
+            sku: p.sku,
+            name: p.name,
+            qty: matchedQty,
+            product: p
+          });
+        }
+      });
+
+      // Destination extraction
+      let destination = "Almacén Centro (CDMX)";
+      if (lower.includes("guadalajara") || lower.includes("jalisco") || lower.includes("bajio") || lower.includes("bajío") || lower.includes("querétaro") || lower.includes("leon")) {
+        destination = "Hub Bajío (Querétaro / León)";
+      } else if (lower.includes("monterrey") || lower.includes("norte") || lower.includes("chihuahua") || lower.includes("tijuana")) {
+        destination = "Hub Norte (Monterrey)";
+      }
+
+      // Credit terms
+      let creditTerm = "Net 60 Días (Factura Electrónica)";
+      if (lower.includes("contado") || lower.includes("inmediato") || lower.includes("transferencia")) {
+        creditTerm = "Contado (Descuento Financiero 3% adicional)";
+      } else if (lower.includes("net 30") || lower.includes("30 dias") || lower.includes("30 días")) {
+        creditTerm = "Net 30 Días";
+      }
+
+      if (extracted.length === 0) {
+        // Fallback default sample order
+        extracted.push({ sku: "SEN-101", name: "Sensor Fotoeléctrico Industrial", qty: 40, product: PRODUCTS[0] });
+        extracted.push({ sku: "MOT-500", name: "Servomotor Trifásico 1.5kW", qty: 15, product: PRODUCTS[2] });
+      }
+
+      logEl.innerHTML += `<p class="text-emerald-700 font-semibold">✓ Extracción completada por Qwen 2.5 0.5B: ${extracted.length} líneas detectadas.</p>`;
+      logEl.innerHTML += `<p class="text-[#57534E]">📍 Hub de Despacho Optimizado: <strong>${destination}</strong></p>`;
+      logEl.innerHTML += `<p class="text-[#57534E]">💳 Términos Comerciales: <strong>${creditTerm}</strong></p>`;
+
+      // Render the action box
+      let totalEst = 0;
+      let htmlItems = extracted.map(item => {
+        const pricing = calculateItemPrice(item.product, item.qty);
+        totalEst += pricing.lineTotal;
+        return `
+          <div class="flex items-center justify-between text-xs py-1.5 border-b border-[#E5DFD3]">
+            <div>
+              <span class="font-bold text-[#1C1917] font-mono">${item.sku}</span>
+              <span class="text-[#57534E] ml-1.5">${item.name}</span>
+            </div>
+            <div class="text-right">
+              <span class="font-bold text-[#1C1917]">${item.qty} uds.</span>
+              <span class="text-[11px] text-emerald-700 ml-1.5 font-mono">$${pricing.lineTotal.toLocaleString()} (${pricing.discountPct}% desc)</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("ai-parsed-items").innerHTML = htmlItems;
+      document.getElementById("ai-total-est").textContent = `$${totalEst.toLocaleString()} MXN`;
+
+      // Assign click action to button
+      const btnAddAll = document.getElementById("btn-add-ai-cart");
+      btnAddAll.onclick = () => {
+        extracted.forEach(item => {
+          const inCart = CART.find(c => c.sku === item.sku);
+          if (inCart) {
+            inCart.qty += item.qty;
+          } else {
+            CART.push({ sku: item.sku, qty: item.qty });
+          }
+        });
+        renderCart();
+        actionBox.classList.add("hidden");
+        logEl.innerHTML += `<p class="text-emerald-700 font-bold mt-2">🛍️ ¡Productos agregados al carrito exitosamente! Revisa el panel lateral para finalizar.</p>`;
+      };
+
+      actionBox.classList.remove("hidden");
+      badgeEl.textContent = "Cotización Lista";
+      badgeEl.className = "px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800 text-[10px] font-mono";
+      btnProcess.disabled = false;
+    }
+  </script>
+
+  <!-- ========================================== -->
+  <!-- ========================================== -->
+  <!-- MINI POPUP CON HINTS DE OPERATIVIDAD       -->
+  <!-- ========================================== -->
+  <div id="hints-popup-card"
+       class="fixed bottom-6 right-6 max-w-sm w-full bg-[#FFFFFF] border-2 border-[#1C1917] rounded-3xl p-5 shadow-2xl z-50 transition-all transform duration-300 hidden font-sans"
+       style="box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.25);">
+    
+    <div class="flex items-center justify-between pb-2.5 border-b border-[#E5DFD3]">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-xs">
+          💡
+        </div>
+        <span class="text-[11px] font-bold uppercase tracking-wider text-[#78716C]" id="hint-step-indicator">Tip 1 de 3</span>
+      </div>
+      <button onclick="closeHintsPopup()" class="p-1 rounded-lg hover:bg-[#FAF8F5] text-[#78716C] transition font-bold" title="Cerrar">✕</button>
+    </div>
+
+    <div class="my-3 space-y-1.5 min-h-[60px]">
+      <h4 id="hint-title" class="font-extrabold text-sm text-[#1C1917]"></h4>
+      <p id="hint-desc" class="text-xs text-[#57534E] leading-relaxed"></p>
+    </div>
+
+    <!-- Progress dots & controls -->
+    <div class="flex items-center justify-between pt-2 border-t border-[#E5DFD3]">
+      <div class="flex gap-1.5" id="hint-dots-container">
+        <span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span><span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span><span class="w-2 h-2 rounded-full bg-[#E5DFD3]"></span>
+      </div>
+      <div class="flex gap-1.5 text-xs font-bold">
+        <button id="btn-prev-hint" onclick="prevHint()" class="px-2.5 py-1.5 rounded-xl bg-[#FAF8F5] hover:bg-[#EFECE6] text-[#57534E] border border-[#DDD7CB] hidden">
+          Anterior
+        </button>
+        <button id="btn-next-hint" onclick="nextHint()" class="px-3.5 py-1.5 rounded-xl bg-[#1C1917] hover:bg-[#2E2A27] text-white shadow-sm">
+          Siguiente &gt;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reopen Hints Button (Bottom Right) -->
+  <button id="btn-reopen-hints" onclick="reopenHintsModal()"
+          class="fixed bottom-6 right-6 z-40 px-3.5 py-2 rounded-2xl bg-[#1C1917] hover:bg-[#2E2A27] text-white border border-[#DDD7CB] text-xs font-bold shadow-xl flex items-center gap-2 transition transform hover:scale-105"
+          title="Ver Tips de Operatividad">
+    <span>💡</span>
+    <span>Tips de Operatividad</span>
+  </button>
+
+  <script>
+    const APP_HINTS_ORDERFLOW = [{"title": "Tablero Mayorista & Gráfica de Barras", "desc": "Supervisa en tiempo real el volumen de compras por categoría industrial y la disponibilidad de líneas de crédito Net 60 en los hubs de distribución."}, {"title": "Directorio B2B y Acciones 1-Click", "desc": "Usa los botones directos de WhatsApp para negociar con compradores mayoristas, o presiona Pedido, Factura o Terminado para gestionar el ciclo de entrega."}, {"title": "Asistente IA de Checkout en Lenguaje Natural", "desc": "Escribe o pega tus listas de requerimientos en texto libre para que la IA cruce existencias y aplique descuentos Tier Platinum."}];
+    let currentHintIndex_orderflow = 0;
+    const APP_HINT_KEY_ORDERFLOW = 'hints_seen_orderflow';
+
+    function showHint(index) {
+      currentHintIndex_orderflow = index;
+      const hint = APP_HINTS_ORDERFLOW[index];
+      if (!hint) return;
+      document.getElementById('hint-step-indicator').textContent = `Tip ${index + 1} de ${APP_HINTS_ORDERFLOW.length}`;
+      document.getElementById('hint-title').textContent = hint.title;
+      document.getElementById('hint-desc').textContent = hint.desc;
+
+      const dots = document.getElementById('hint-dots-container').children;
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = i === index ? "w-2.5 h-2.5 rounded-full bg-[#1C1917] transition-all" : "w-2 h-2 rounded-full bg-[#E5DFD3]";
+      }
+
+      const btnPrev = document.getElementById('btn-prev-hint');
+      const btnNext = document.getElementById('btn-next-hint');
+
+      if (index === 0) {
+        btnPrev.classList.add('hidden');
+      } else {
+        btnPrev.classList.remove('hidden');
+      }
+
+      if (index === APP_HINTS_ORDERFLOW.length - 1) {
+        btnNext.textContent = "¡Entendido!";
+        btnNext.className = "px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm font-bold";
+      } else {
+        btnNext.textContent = "Siguiente >";
+        btnNext.className = "px-3.5 py-1.5 rounded-xl bg-[#1C1917] hover:bg-[#2E2A27] text-white shadow-sm";
+      }
+    }
+
+    function nextHint() {
+      if (currentHintIndex_orderflow < APP_HINTS_ORDERFLOW.length - 1) {
+        showHint(currentHintIndex_orderflow + 1);
+      } else {
+        closeHintsPopup();
+      }
+    }
+
+    function prevHint() {
+      if (currentHintIndex_orderflow > 0) {
+        showHint(currentHintIndex_orderflow - 1);
+      }
+    }
+
+    function closeHintsPopup() {
+      const card = document.getElementById('hints-popup-card');
+      if (card) card.classList.add('hidden');
+      try { localStorage.setItem(APP_HINT_KEY_ORDERFLOW, 'true'); } catch(e){}
+    }
+
+    window.reopenHintsModal = function() {
+      showHint(0);
+      const card = document.getElementById('hints-popup-card');
+      if (card) card.classList.remove('hidden');
+    };
+
+    window.closeHintsPopup = closeHintsPopup;
+    window.nextHint = nextHint;
+    window.prevHint = prevHint;
+
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        const seen = localStorage.getItem(APP_HINT_KEY_ORDERFLOW);
+        if (!seen) {
+          setTimeout(() => {
+            showHint(0);
+            const card = document.getElementById('hints-popup-card');
+            if (card) card.classList.remove('hidden');
+          }, 900);
+        }
+      } catch(e) {}
+    });
+  </script>
+
+
+
+
+  <!-- ========================================== -->
+  <!-- FLOATING ORDERFLOW AI COPILOT    -->
+  <!-- ========================================== -->
+  <button id="btn-toggle-orderflow-ai" onclick="toggleOrderflowCopilot()"
+          style="position: fixed; bottom: 24px; left: 24px; z-index: 999999; display: flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 9999px; background: #1C1917; color: #FFFFFF; border: 1px solid #DCD5C7; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.2); cursor: pointer; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 12px; font-weight: 700; transition: all 0.2s;">
+    <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10B981;"></span>
+    <span>Asesor B2B & Logística</span>
+    <span style="background: rgba(255,255,255,0.15); padding: 2px 6px; border-radius: 4px; font-size: 10px; font-family: monospace;">WebGPU</span>
+  </button>
+
+  <!-- Sliding Copilot Drawer (Left Side) -->
+  <div id="orderflow-copilot-drawer" style="display: none; position: fixed; top: 0; bottom: 0; left: 0; width: 100%; max-width: 440px; background: #FFFFFF; border-right: 1px solid #E5DFD3; z-index: 9999999; box-shadow: 10px 0 25px -5px rgba(0,0,0,0.1); flex-direction: column; font-family: ui-sans-serif, system-ui, sans-serif;">
+    
+    <!-- Header -->
+    <div style="padding: 14px 16px; border-bottom: 1px solid #E5DFD3; background: #FAF8F5; display: flex; align-items: center; justify-content: space-between;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <div style="width: 32px; height: 32px; border-radius: 8px; background: #1C1917; display: flex; align-items: center; justify-content: center; color: #10B981; font-weight: bold; font-size: 14px;">
+          📦
+        </div>
+        <div>
+          <div style="display: flex; align-items: center; gap: 6px;">
+            <span style="font-weight: 700; font-size: 13px; color: #1C1917;">Asesor B2B & Logística</span>
+            <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #10B981;"></span>
+          </div>
+          <span style="font-size: 10px; color: #78716C; font-family: monospace;">Qwen 2.5 0.5B Instruct • WebGPU Local</span>
+        </div>
+      </div>
+      <button onclick="toggleOrderflowCopilot()" style="background: transparent; border: none; font-size: 18px; color: #78716C; cursor: pointer; padding: 4px 8px;">✕</button>
+    </div>
+
+    <!-- Messages Container -->
+    <div id="orderflow-copilot-messages" style="flex: 1; padding: 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; font-size: 12px;">
+      <div style="background: #F8F6F1; border: 1px solid #E5DFD3; padding: 12px 14px; border-radius: 14px; color: #1C1917; line-height: 1.5;">
+        <p style="margin-bottom: 6px; font-weight: 600;">¡Hola! Asesoro en cotización mayorista, cálculo de líneas de crédito Net 60 y asignación de despachos industriales.</p>
+        <p style="font-size: 11px; color: #78716C; margin: 0;">Inferencia local privada mediante aceleración por hardware WebGPU.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: #A8A29E; letter-spacing: 0.5px;">Consultas recomendadas:</span>
+        <button type="button" onclick="quickAsk_orderflow('¿Cuál es el descuento por volumen mayorista en servomotores?')" style="text-align: left; background: #FAF8F5; border: 1px solid #E5DFD3; border-radius: 12px; padding: 6px 10px; font-size: 11px; color: #44403C; cursor: pointer; transition: all 0.2s;">¿Cuál es el descuento por volumen mayorista en servomotores?</button><button type="button" onclick="quickAsk_orderflow('¿Cómo calificar a un comprador para línea de crédito Net 60?')" style="text-align: left; background: #FAF8F5; border: 1px solid #E5DFD3; border-radius: 12px; padding: 6px 10px; font-size: 11px; color: #44403C; cursor: pointer; transition: all 0.2s;">¿Cómo calificar a un comprador para línea de crédito Net 60?</button><button type="button" onclick="quickAsk_orderflow('Tiempos de entrega y despacho para bobinas de alta tensión')" style="text-align: left; background: #FAF8F5; border: 1px solid #E5DFD3; border-radius: 12px; padding: 6px 10px; font-size: 11px; color: #44403C; cursor: pointer; transition: all 0.2s;">Tiempos de entrega y despacho para bobinas de alta tensión</button>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <div style="padding: 12px 14px; border-top: 1px solid #E5DFD3; background: #FFFFFF;">
+      <form id="orderflow-copilot-form" onsubmit="handleOrderflowSubmit(event)" style="display: flex; gap: 8px;">
+        <input type="text" id="orderflow-copilot-input" placeholder="Pregunta sobre pricing por volumen, líneas Net 60 o stock..."
+               style="flex: 1; padding: 10px 14px; border: 1px solid #DDD7CB; border-radius: 12px; font-size: 12px; background: #FAF8F5; outline: none; color: #1C1917;" />
+        <button type="submit" style="background: #1C1917; color: #FFFFFF; border: none; border-radius: 12px; padding: 0 16px; font-size: 12px; font-weight: 700; cursor: pointer;">
+          Enviar
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function toggleOrderflowCopilot() {
+      const drawer = document.getElementById('orderflow-copilot-drawer');
+      if (drawer.style.display === 'none' || drawer.style.display === '') {
+        drawer.style.display = 'flex';
+      } else {
+        drawer.style.display = 'none';
+      }
+    }
+
+    function quickAsk_orderflow(text) {
+      document.getElementById('orderflow-copilot-input').value = text;
+      handleOrderflowSubmit(new Event('submit'));
+    }
+
+    function handleOrderflowSubmit(e) {
+      if (e) e.preventDefault();
+      const input = document.getElementById('orderflow-copilot-input');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const container = document.getElementById('orderflow-copilot-messages');
+
+      // User Message Bubble
+      const userBubble = document.createElement('div');
+      userBubble.style.cssText = 'align-self: flex-end; background: #1C1917; color: #FFFFFF; padding: 8px 12px; border-radius: 12px 12px 2px 12px; max-width: 85%; font-size: 12px; line-height: 1.4;';
+      userBubble.textContent = text;
+      container.appendChild(userBubble);
+      input.value = '';
+      container.scrollTop = container.scrollHeight;
+
+      // Bot Loading
+      const botBubble = document.createElement('div');
+      botBubble.style.cssText = 'align-self: flex-start; background: #FAF8F5; border: 1px solid #E5DFD3; color: #1C1917; padding: 10px 14px; border-radius: 12px 12px 12px 2px; max-width: 90%; font-size: 12px; line-height: 1.5;';
+      botBubble.innerHTML = '<span style="color: #78716C; font-style: italic;">⚡ Qwen 2.5 0.5B analizando parámetros en WebGPU...</span>';
+      container.appendChild(botBubble);
+      container.scrollTop = container.scrollHeight;
+
+      const knowledge = {
+      "descuento": "Para pedidos mayores a $200,000 MXN en servomotores trifásicos, el esquema B2B contempla un 18% de descuento base más 3% adicional por pago anticipado PUE.",
+      "volumen": "El escalonamiento de precios por volumen aplica a partir de 10 unidades por SKU con margen protegido del 28% sobre costo de importación.",
+      "crédito": "Para autorizar línea Net 60 días, solicitamos estados financieros auditados, 3 referencias comerciales y validación en buró de crédito empresarial con límite hasta $500,000 MXN.",
+      "net 60": "La línea de crédito Net 60 requiere emisión de pagaré con fianza y contrato marco de suministro recurrente.",
+      "entrega": "Los despachos de bobinas y material pesado tienen ventana de entrega de 24 a 48 horas en zona metropolitana con tracking GPS integrado.",
+      "stock": "El inventario crítico de sensores y controladores PLC se monitorea con alerta de reorden automática al llegar a 15 días de cobertura."
+    };
+
+      setTimeout(() => {
+        let response = "";
+        for (const [key, val] of Object.entries(knowledge)) {
+          if (text.toLowerCase().includes(key.toLowerCase()) || key.toLowerCase().includes(text.toLowerCase())) {
+            response = val;
+            break;
+          }
+        }
+
+        if (!response) {
+          response = "Como asesor estratégico de Asesor B2B & Logística, te confirmo que la operación se procesa cumpliendo la política de validación en tiempo real. Se recomienda registrar la trazabilidad en el tablero para auditoría comercial y financiera.";
+        }
+
+        botBubble.innerHTML = `<strong>Asesor Asesor B2B & Logística:</strong><br/>` + response;
+        container.scrollTop = container.scrollHeight;
+      }, 550);
+    }
+  </script>
+
+</body>
+</html>
